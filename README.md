@@ -1,14 +1,14 @@
 # Przełom ’68 na Androida
 
-**Przełom ’68 0.4.2** to gra offline na mapie Zapora R-9. Wybierz jeden z trzech czołgów, przećwicz strzelanie do ruchomego celu i wejdź do bitwy 5 na 5 z dziewięcioma botami. Wymagany jest Android 8 lub nowszy i OpenGL ES 3.0.
+**Przełom ’68 0.4.3** to gra offline na mapie Zapora R-9. Wybierz jeden z trzech czołgów, przećwicz strzelanie do ruchomego celu i wejdź do bitwy 5 na 5 z dziewięcioma botami. Wymagany jest Android 8 lub nowszy i OpenGL ES 3.0.
 
-**[Pobierz Bazę ’68 1.0.3 · APK, 1,37 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4020/Baza68.apk)** · [Baza w ZIP](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4020/Baza68.zip) · [Zmiany w 0.4.2](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases/tag/android-4020) · [Historia wydań](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases)
+**[Pobierz Bazę ’68 1.0.3 · APK, 1,37 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4030/Baza68.apk)** · [Baza w ZIP](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4030/Baza68.zip) · [Zmiany w 0.4.3](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases/tag/android-4030) · [Historia wydań](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases)
 
 ## Masz już Bazę
 
 1. Zakończ bitwę, połącz się z Wi-Fi i otwórz **Bazę ’68**. Zostaw poprzednią grę na telefonie. Wersja Bazy 1.0.3 pozostaje aktualna.
-2. Poczekaj na sprawdzenie GitHuba i pobranie zmian. Z wersji 0.4.0 wystarczy około **2,10 MB**. Jeżeli pojawi się przycisk **Aktualizuj i graj** lub pytanie Androida, potwierdź po sprawdzeniu źródła.
-3. Gdy widzisz **Na telefonie / 0.4.2**, wybierz **Graj**. Numer gry jest także w lewym górnym rogu garażu. Strzałka przy stanie gry ponawia sprawdzenie.
+2. Poczekaj na sprawdzenie GitHuba i pobranie zmian. Z wersji 0.4.2 wystarczy około **2,25 MB**. Jeżeli pojawi się przycisk **Aktualizuj i graj** lub pytanie Androida, potwierdź po sprawdzeniu źródła.
+3. Gdy widzisz **Na telefonie / 0.4.3**, wybierz **Graj**. Numer gry jest także w lewym górnym rogu garażu. Strzałka przy stanie gry ponawia sprawdzenie.
 
 ## Instalacja na telefonie
 
@@ -25,8 +25,8 @@
 
 ## Pozostałe pliki
 
-[Pełna gra 0.4.2 w ZIP · 15,85 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4020/Przelom68.zip) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4020/SHA256.txt)
+[Pełna gra 0.4.3 w ZIP · 16,00 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4030/Przelom68.zip) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4030/SHA256.txt)
 
-Jeśli instalujesz grę ręcznie, wypakuj ZIP i otwórz **Przelom68-Android-0.4.2.apk**. Odinstalowanie gry usuwa jej lokalne ustawienia i statystyki. Pliki **kanal.p68** i **zmiany.p68** pobiera sama Baza.
+Jeśli instalujesz grę ręcznie, wypakuj ZIP i otwórz **Przelom68-Android-0.4.3.apk**. Odinstalowanie gry usuwa jej lokalne ustawienia i statystyki. Pliki **kanal.p68** i **zmiany.p68** pobiera sama Baza.
 
 Repozytorium zawiera wyłącznie wydania gry, Bazy i informacje o instalacji.
