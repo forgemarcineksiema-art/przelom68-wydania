@@ -2,17 +2,17 @@
 
 **[Pobierz Bazę ’68 1.2.0 · APK, 2,61 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-120/Baza68.apk)** · [Baza w ZIP](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-120/Baza68.zip) · [Historia wydań](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases)
 
-**Przełom ’68 0.4.5** to gra offline na mapie Zapora R-9. Wybierz jeden z trzech czołgów, przećwicz strzelanie do ruchomego celu i wejdź do bitwy 5 na 5 z dziewięcioma botami. Wymagany jest Android 8 lub nowszy i OpenGL ES 3.0.
+**Przełom ’68 0.4.6** to gra offline na mapie Zapora R-9. Wybierz jeden z trzech czołgów, przećwicz strzelanie do ruchomego celu i wejdź do bitwy 5 na 5 z dziewięcioma botami. Wymagany jest Android 8 lub nowszy i OpenGL ES 3.0.
 
-**Wersja 0.4.5** poprawia ruch wozu podczas przyspieszania, hamowania i cofania. Każde koło pracuje osobno. Na miękkim gruncie widać odciski ogniw, poślizg i wysychanie ziemi. W garażu wybierz **Test 3D**, aby obejrzeć zawieszenie Groma w ruchu i zmierzyć płynność na własnym telefonie.
+**Wersja 0.4.6 · Sokole Oko** odsłania pojazd dzięki nowemu układowi HUD i dalszej kamerze. W lunecie przeciągnij ikonę w górę, aby płynnie powiększyć obraz do ×12. Wytrzymałość i prędkość są po stronie drążka. Na przycisku strzału znajdziesz czas do przeładowania. W garażu **Test 3D** mierzy płynność i pozwala zapisać bardziej szczegółowy raport TXT.
 
 ## Aktualizacja Bazy i gry
 
 1. Zakończ bitwę i połącz się z Wi-Fi. Jeśli masz już Bazę 1.2.0, przejdź do kroku 2. W pozostałych przypadkach otwórz **Baza68.apk** i wybierz **Aktualizuj**. Przy pierwszej instalacji wybierz **Zainstaluj**. Jeżeli pobierasz ZIP, wypakuj go w aplikacji Pliki. Zostaw poprzednią grę na telefonie. Odinstalowanie gry usuwa lokalne ustawienia i statystyki.
 2. Otwórz **Bazę ’68**. U góry zobaczysz numer Bazy. Pole **Na telefonie** pokazuje zainstalowaną wersję gry. Jeśli poprzednia próba utknęła i nie ma już okna instalatora Androida, wybierz **Przejdź do APK** i potwierdź **Przejdź**. Baza przestanie czekać na starą próbę.
-3. Na telefonie ze starszą wersją wybierz **Aktualizuj i graj** lub **Przygotuj i graj**. Aby uzyskać 0.4.5, poczekaj na sprawdzenie GitHuba. Z gry 0.4.4 Baza pobierze ok. 2,33 MB. Pakiet wbudowany w Bazę 1.2.0 bez internetu prowadzi do 0.4.3. Na telefonie bez gry wybierz **Pobierz i graj**.
+3. Na telefonie ze starszą wersją wybierz **Aktualizuj i graj** lub **Przygotuj i graj**. Aby uzyskać 0.4.6, poczekaj na sprawdzenie GitHuba. Z gry 0.4.5 Baza pobierze ok. 2,34 MB. Pakiet wbudowany w Bazę 1.2.0 bez internetu prowadzi do 0.4.3. Na telefonie bez gry wybierz **Pobierz i graj**.
 4. Jeśli Android poprosi o zezwolenie na instalację gry, sprawdź, czy źródłem jest **Baza ’68**. Wróć do Bazy i potwierdź komunikat systemowy. Zostaw włączone Play Protect.
-5. Gdy zobaczysz **0.4.5** w polu **Na telefonie**, możesz grać. Numer gry jest także w garażu. Strzałka przy stanie gry ponawia sprawdzenie. Przy problemie z plikami skorzystaj z opcji **Sprawdź pliki od nowa** w ustawieniach Bazy.
+5. Gdy zobaczysz **0.4.6** w polu **Na telefonie**, możesz grać. Numer gry jest także w garażu. Strzałka przy stanie gry ponawia sprawdzenie. Przy problemie z plikami skorzystaj z opcji **Sprawdź pliki od nowa** w ustawieniach Bazy.
 
 ## Xiaomi, Redmi i POCO
 
@@ -29,6 +29,6 @@
 
 ## Pozostałe pliki
 
-[Pełna gra 0.4.5 w ZIP · 16,07 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4050/Przelom68.zip) · [Zmiany w grze 0.4.5](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases/tag/android-4050) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4050/SHA256.txt)
+[Pełna gra 0.4.6 w ZIP · 16,09 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4060/Przelom68.zip) · [Zmiany w grze 0.4.6](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases/tag/android-4060) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4060/SHA256.txt)
 
-Jeśli instalujesz grę ręcznie, wypakuj ZIP i otwórz **Przelom68-Android-0.4.5.apk**. Pliki **kanal.p68** i **zmiany.p68** pobiera sama Baza.
+Jeśli instalujesz grę ręcznie, wypakuj ZIP i otwórz **Przelom68-Android-0.4.6.apk**. Pliki **kanal.p68** i **zmiany.p68** pobiera sama Baza.
