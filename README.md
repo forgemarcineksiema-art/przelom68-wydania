@@ -1,29 +1,32 @@
 # Przełom ’68 na Androida
 
-**[Pobierz Bazę ’68 1.0.3 · APK · 1,37 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-103/Baza68.apk)** · [Baza w ZIP](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-103/Baza68.zip) · [Historia wydań](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases)
+**Przełom ’68 0.4.0** to gra offline na mapie Zapora R-9. Wybierz jeden z trzech czołgów, przećwicz strzelanie do ruchomego celu i wejdź do bitwy 5 na 5 z dziewięcioma botami. Wymagany jest Android 8 lub nowszy i OpenGL ES 3.0.
 
-Baza ’68 to aplikacja do uruchamiania i aktualizacji gry Przełom ’68. Do pobierania nie trzeba konta GitHub. Gra działa offline. Telefon musi obsługiwać Androida 8 lub nowszego i OpenGL ES 3.0.
+**[Pobierz Bazę ’68 1.0.3 · APK, 1,37 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4000/Baza68.apk)** · [Baza w ZIP](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4000/Baza68.zip) · [Zmiany w 0.4.0](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases/tag/android-4000) · [Historia wydań](https://github.com/forgemarcineksiema-art/przelom68-wydania/releases)
+
+## Masz już Bazę
+
+1. Zakończ bitwę, połącz się z Wi-Fi i otwórz **Bazę ’68**. Zostaw poprzednią grę na telefonie. Wersja Bazy 1.0.3 pozostaje aktualna.
+2. Poczekaj na sprawdzenie GitHuba i pobranie zmian. Z Alfy 0.3.6 wystarczy około **2,05 MB**. Jeżeli pojawi się przycisk **Aktualizuj i graj** lub pytanie Androida, potwierdź po sprawdzeniu źródła.
+3. Gdy widzisz **Na telefonie / 0.4.0**, wybierz **Graj**. Numer gry jest także w lewym górnym rogu garażu. Strzałka przy stanie gry ponawia sprawdzenie.
 
 ## Instalacja na telefonie
 
-1. **Zostaw dotychczasową grę i jej dane.** Pobierz i otwórz **Baza68.apk**. Jeśli korzystasz z ZIP, najpierw wypakuj go w aplikacji Pliki. Jeśli masz już Bazę, zainstaluj wersję 1.0.3 jako jej aktualizację. Zachowaj włączone Play Protect.
-2. Uruchom **Bazę ’68**. Przy pierwszej instalacji gry wybierz **Pobierz i graj**. Jeśli na telefonie jest już gra, wybierz **Aktualizuj i graj** lub **Graj**.
-3. Jeżeli Android poprosi o zgodę na instalowanie gry, upewnij się, że źródłem jest **Baza ’68**. Zezwól tej aplikacji na instalację i wróć przyciskiem Wstecz. Potwierdź komunikat systemowy, jeśli się pojawi.
-
-Jeśli gra jest już w wersji 0.3.6 Alfa 3, wystarczy zaktualizować samą Bazę. Po instalacji gry Baza 1.0.3 czeka na zakończenie pracy instalatora Androida, zanim otworzy garaż.
+1. Otwórz **Baza68.apk** z linku powyżej. Jeśli masz ZIP, wypakuj go w aplikacji Pliki. Starszą Bazę możesz zaktualizować w miejscu. Wersje 1.0 i 1.0.1 wymagają aktualizacji, żeby korzystać z obecnego kanału.
+2. Uruchom Bazę i wybierz **Pobierz i graj**. Jeżeli gra jest już na telefonie, możesz zobaczyć **Aktualizuj i graj** lub **Graj**.
+3. Gdy Android poprosi o zezwolenie na instalację gry, sprawdź, czy źródłem jest **Baza ’68**. Wróć z ustawień do Bazy i potwierdź komunikat systemowy, jeśli się pojawi. Zostaw włączone Play Protect.
 
 ## Jak działają aktualizacje
 
-Otwieraj Bazę, aby sprawdzić nowe wydanie. Połączenie z internetem jest potrzebne do pobrania nowych plików. Przy braku sieci możesz korzystać z wersji zainstalowanej na telefonie.
+- Baza sprawdza podpis opisu wydania, pobrany pakiet i certyfikat gry. Do pobierania nie trzeba konta GitHub.
+- Automatyczne pobieranie domyślnie działa w sieci bez limitu danych. W ustawieniach Bazy możesz zmienić tę opcję. Android może opóźniać pobieranie w tle.
+- Do instalacji otwórz Bazę. Na Androidzie 12 i nowszym, jeśli poprzednią wersję zainstalowała Baza, system może zatwierdzić aktualizację bez dotykania przycisku. Android lub MIUI może też poprosić o zgodę.
+- Bez internetu możesz uruchomić zainstalowaną grę. Ikona gry otwiera ją z pominięciem sprawdzania aktualizacji. Aktualizacje samej Bazy mają osobny instalator.
 
-- Baza weryfikuje podpis informacji o wydaniu, pliki i certyfikat gry. Jeżeli modele się nie zmieniły, może pobrać tylko zmiany.
-- Domyślnie pobiera pliki gry automatycznie w sieci bez limitu danych. W ustawieniach można to zmienić. System może opóźniać pobieranie w tle.
-- Instalacja zaczyna się w otwartej Bazie. Android może wymagać potwierdzenia. Aktualizacje samej Bazy są osobnym instalatorem.
+## Pozostałe pliki
 
-## Pliki do pobrania
+[Pełna gra 0.4.0 w ZIP · 15,79 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4000/Przelom68.zip) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/android-4000/SHA256.txt)
 
-[Pełna gra w ZIP · 14,78 MB](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-103/Przelom68.zip) · [Sumy kontrolne SHA-256](https://raw.githubusercontent.com/forgemarcineksiema-art/przelom68-wydania/refs/tags/baza-103/SHA256.txt)
+Jeśli instalujesz grę ręcznie, wypakuj ZIP i otwórz **Przelom68-Android-0.4.0.apk**. Odinstalowanie gry usuwa jej lokalne ustawienia i statystyki. Pliki **kanal.p68** i **zmiany.p68** pobiera sama Baza.
 
-Do normalnej gry wystarczy Baza. Pliki **kanal.p68** i **zmiany.p68** są przeznaczone dla niej. Nie musisz ich pobierać ręcznie. Odinstalowanie gry usuwa jej lokalne ustawienia i statystyki.
-
-To repozytorium zawiera wyłącznie wydania gry, Bazy i informacje o instalacji.
+Repozytorium zawiera wyłącznie wydania gry, Bazy i informacje o instalacji.
